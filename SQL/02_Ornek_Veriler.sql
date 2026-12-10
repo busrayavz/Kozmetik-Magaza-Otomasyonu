@@ -1,8 +1,8 @@
 USE KozmetikMagazaDB;
 GO
 
--- 1. Kategoriler (10 Adet)
-INSERT INTO Kategoriler (KategoriAdi) VALUES
+
+INSERT INTO Kategoriler VALUES
 (N'Ruj ve Dudak'),
 (N'Cilt Bakım'),
 (N'Parfüm ve Deodorant'),
@@ -14,8 +14,8 @@ INSERT INTO Kategoriler (KategoriAdi) VALUES
 (N'Tırnak Bakımı'),
 (N'Makyaj Aksesuarları');
 
--- 2. Markalar (12 Adet)
-INSERT INTO Markalar (MarkaAdi, Ulke) VALUES
+
+INSERT INTO Markalar  VALUES
 (N'Maybelline', N'ABD'),
 (N'L''Oréal Paris', N'Fransa'),
 (N'La Roche-Posay', N'Fransa'),
@@ -82,7 +82,7 @@ INSERT INTO Musteriler (Ad, Soyad, Telefon, Email, Sehir) VALUES
 (N'Zehra', N'Bilgin', '05411112249', 'zehra.bilgin@mail.com', N'İzmir'),
 (N'Cemre', N'Altın', '05422223350', 'cemre.altin@mail.com', N'İstanbul');
 
--- 4. Ürünler (100 Adet)
+
 INSERT INTO Urunler (UrunAdi, KategoriID, MarkaID, Fiyat, Stok, Barkod) VALUES
 (N'SuperStay Matte Ink Ruj', 1, 1, 450.00, 45, '869000100001'),
 (N'Lifter Gloss Dudak Parlatıcısı', 1, 1, 390.00, 38, '869000100002'),
@@ -185,7 +185,7 @@ INSERT INTO Urunler (UrunAdi, KategoriID, MarkaID, Fiyat, Stok, Barkod) VALUES
 (N'Azelaic Acid Suspension 10% Krem', 2, 12, 540.00, 32, '869000100099'),
 (N'Salicylic Acid 2% Solution Serum', 2, 12, 480.00, 38, '869000100100');
 
--- 5. Siparişler (40 Adet)
+
 INSERT INTO Siparisler (MusteriID, SiparisTarihi, ToplamTutar) VALUES
 (1, GETDATE(), 1280.00),
 (2, GETDATE(), 2800.00),
@@ -228,7 +228,7 @@ INSERT INTO Siparisler (MusteriID, SiparisTarihi, ToplamTutar) VALUES
 (36, GETDATE(), 1830.00),
 (37, GETDATE(), 2240.00);
 
--- 6. Sipariş Detayları (82 Adet)
+
 INSERT INTO SiparisDetaylari (SiparisID, UrunID, Adet, BirimFiyat) VALUES
 (1, 1, 2, 450.00),
 (1, 3, 1, 380.00),
