@@ -316,3 +316,14 @@ GO
 SELECT * FROM Urunler;
 SELECT * FROM Musteriler;
 SELECT * FROM Siparisler;
+
+
+USE KozmetikMagazaDB;
+GO
+
+UPDATE Musteriler SET KayitTarihi = '2026-07-10 10:00:00' WHERE MusteriID >= 1 AND MusteriID <= 10;
+UPDATE Musteriler SET KayitTarihi = '2026-07-25 14:30:00' WHERE MusteriID >= 11 AND MusteriID <= 20;
+UPDATE Musteriler SET KayitTarihi = '2026-08-05 11:15:00' WHERE MusteriID >= 21 AND MusteriID <= 30;
+UPDATE Musteriler SET KayitTarihi = '2026-08-18 16:45:00' WHERE MusteriID >= 31 AND MusteriID <= 40;
+UPDATE Musteriler SET KayitTarihi = '2026-08-28 13:20:00' WHERE MusteriID >= 41 AND MusteriID <= 50;
+GO
