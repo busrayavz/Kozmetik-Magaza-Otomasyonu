@@ -29,7 +29,7 @@ INSERT INTO Markalar  VALUES
 (N'Pastel', N'Türkiye'),
 (N'The Ordinary', N'Kanada');
 
--- 3. Müşteriler (50 Adet)
+
 INSERT INTO Musteriler (Ad, Soyad, Telefon, Email, Sehir) VALUES
 (N'Zeynep', N'Kaya', '05321112201', 'zeynep.kaya@mail.com', N'Burdur'),
 (N'Elif', N'Demir', '05332223302', 'elif.demir@mail.com', N'Antalya'),
