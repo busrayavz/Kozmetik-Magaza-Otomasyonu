@@ -313,6 +313,6 @@ INSERT INTO SiparisDetaylari (SiparisID, UrunID, Adet, BirimFiyat) VALUES
 (40, 75, 1, 890.00);
 GO
 
-SELECT COUNT(*) AS ToplamUrun FROM Urunler;
-SELECT COUNT(*) AS ToplamMusteri FROM Musteriler;
-SELECT COUNT(*) AS ToplamSiparis FROM Siparisler;
+SELECT * FROM Urunler;
+SELECT * FROM Musteriler;
+SELECT * FROM Siparisler;
