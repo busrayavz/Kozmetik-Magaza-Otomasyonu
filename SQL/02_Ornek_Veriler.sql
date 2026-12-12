@@ -29,7 +29,7 @@ INSERT INTO Markalar  VALUES
 (N'Pastel', N'Türkiye'),
 (N'The Ordinary', N'Kanada');
 
-
+-- 3. Müşteriler (50 Adet)
 INSERT INTO Musteriler (Ad, Soyad, Telefon, Email, Sehir) VALUES
 (N'Zeynep', N'Kaya', '05321112201', 'zeynep.kaya@mail.com', N'Burdur'),
 (N'Elif', N'Demir', '05332223302', 'elif.demir@mail.com', N'Antalya'),
@@ -326,4 +326,14 @@ UPDATE Musteriler SET KayitTarihi = '2026-07-25 14:30:00' WHERE MusteriID >= 11 
 UPDATE Musteriler SET KayitTarihi = '2026-08-05 11:15:00' WHERE MusteriID >= 21 AND MusteriID <= 30;
 UPDATE Musteriler SET KayitTarihi = '2026-08-18 16:45:00' WHERE MusteriID >= 31 AND MusteriID <= 40;
 UPDATE Musteriler SET KayitTarihi = '2026-08-28 13:20:00' WHERE MusteriID >= 41 AND MusteriID <= 50;
+GO
+
+UPDATE Siparisler SET SiparisTarihi = '2026-09-08 11:20:00' WHERE SiparisID >= 1 AND SiparisID <= 5;
+UPDATE Siparisler SET SiparisTarihi = '2026-09-22 16:45:00' WHERE SiparisID >= 6 AND SiparisID <= 10;
+UPDATE Siparisler SET SiparisTarihi = '2026-10-05 13:10:00' WHERE SiparisID >= 11 AND SiparisID <= 15;
+UPDATE Siparisler SET SiparisTarihi = '2026-10-19 18:30:00' WHERE SiparisID >= 16 AND SiparisID <= 20;
+UPDATE Siparisler SET SiparisTarihi = '2026-11-04 10:15:00' WHERE SiparisID >= 21 AND SiparisID <= 25;
+UPDATE Siparisler SET SiparisTarihi = '2026-11-21 15:40:00' WHERE SiparisID >= 26 AND SiparisID <= 30;
+UPDATE Siparisler SET SiparisTarihi = '2026-12-03 12:05:00' WHERE SiparisID >= 31 AND SiparisID <= 35;
+UPDATE Siparisler SET SiparisTarihi = '2026-12-10 19:25:00' WHERE SiparisID >= 36 AND SiparisID <= 40;
 GO
